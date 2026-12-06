@@ -1,0 +1,285 @@
+.root {
+    -fx-background-color: linear-gradient(to bottom, #8a765f, #5a493a);
+}
+
+.title {
+    -fx-font-size: 40px;
+    -fx-font-family: "Serif";
+    -fx-text-fill: #fff7eb;
+    -fx-effect: dropshadow(gaussian, rgba(44, 26, 10, 0.35), 16, 0.24, 0, 3);
+}
+
+.loading-bar {
+    -fx-accent: #8c6a3d;
+}
+
+.role-card {
+    -fx-background-color: linear-gradient(to bottom right, #fff5df, #f0dfbd);
+    -fx-background-radius: 26;
+    -fx-border-color: rgba(117, 83, 40, 0.55);
+    -fx-border-radius: 26;
+    -fx-border-width: 2;
+    -fx-pref-width: 250;
+    -fx-pref-height: 290;
+    -fx-effect: dropshadow(gaussian, rgba(35, 22, 12, 0.34), 28, 0.26, 0, 10);
+    -fx-cursor: hand;
+}
+
+.card-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2d231b;
+}
+
+.card-desc {
+    -fx-font-size: 15px;
+    -fx-text-fill: #5a4632;
+    -fx-text-alignment: center;
+    -fx-line-spacing: 4px;
+}
+
+.role-card-player {
+    -fx-border-color: #4f9f57;
+}
+
+.role-card-spectator {
+    -fx-border-color: #4b87c8;
+}
+
+.role-card-referee {
+    -fx-border-color: #c38b3c;
+}
+
+/* --- Form Styles --- */
+
+.text-field {
+    -fx-background-color: #f2e6d4;
+    -fx-background-radius: 5;
+    -fx-border-color: #8c6a3d;
+    -fx-border-radius: 5;
+    -fx-text-fill: #3b2f25;
+    -fx-font-size: 14px;
+    -fx-prompt-text-fill: #8c6a3d;
+    -fx-padding: 8 12;
+}
+
+.text-field:focused {
+    -fx-border-color: #d4a017;
+    -fx-effect: dropshadow(gaussian, rgba(212, 160, 23, 0.4), 10, 0, 0, 0);
+}
+
+.button {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-background-radius: 5;
+    -fx-padding: 10 20;
+}
+
+.button-primary {
+    -fx-background-color: #8c6a3d;
+    -fx-text-fill: #f2e6d4;
+}
+
+.button-primary:hover {
+    -fx-background-color: #a67c48;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 5, 0, 0, 2);
+}
+
+.button-secondary {
+    -fx-background-color: transparent;
+    -fx-text-fill: #8c6a3d;
+    -fx-border-color: #8c6a3d;
+    -fx-border-radius: 5;
+    -fx-border-width: 2;
+}
+
+.button-secondary:hover {
+    -fx-background-color: rgba(140, 106, 61, 0.1);
+}
+
+/* --- Home Page Styles --- */
+
+.welcome-text {
+    -fx-font-size: 28px;
+    -fx-font-family: "Serif";
+    -fx-text-fill: #f2e6d4;
+    -fx-font-weight: bold;
+}
+
+.menu-bar {
+    -fx-background-color: rgba(0, 0, 0, 0.2);
+    -fx-padding: 10;
+}
+
+.menu-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #d4a017;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-border-width: 0 0 2 0;
+    -fx-border-color: transparent;
+}
+
+.menu-button:hover {
+    -fx-border-color: #d4a017;
+    -fx-text-fill: #f2e6d4;
+}
+
+.button-join {
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: white;
+}
+
+.button-join:hover {
+    -fx-background-color: #45a049;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 8, 0, 0, 2);
+}
+
+.button-logout {
+    -fx-background-color: #f0ad4e;
+    -fx-text-fill: white;
+}
+
+.button-logout:hover {
+    -fx-background-color: #ec971f;
+}
+
+.button-quit {
+    -fx-background-color: #d9534f;
+    -fx-text-fill: white;
+}
+
+.button-quit:hover {
+    -fx-background-color: #c9302c;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 8, 0, 0, 2);
+}
+
+/* --- Profile Styles --- */
+
+.profile-subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: rgba(242, 230, 212, 0.78);
+}
+
+.profile-card {
+    -fx-background-color: rgba(242, 230, 212, 0.08);
+    -fx-background-radius: 16;
+    -fx-border-color: rgba(212, 160, 23, 0.35);
+    -fx-border-radius: 16;
+    -fx-border-width: 1.2;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.20), 10, 0.18, 0, 3);
+}
+
+.profile-section-title {
+    -fx-font-size: 18px;
+    -fx-font-family: "Serif";
+    -fx-font-weight: bold;
+    -fx-text-fill: #f2e6d4;
+}
+
+.profile-hint {
+    -fx-font-size: 12px;
+    -fx-text-fill: rgba(242, 230, 212, 0.72);
+}
+
+.profile-info-row {
+    -fx-padding: 4 0;
+    -fx-border-color: rgba(242, 230, 212, 0.08);
+    -fx-border-width: 0 0 1 0;
+}
+
+.profile-info-label {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #d4a017;
+}
+
+.profile-info-value {
+    -fx-font-size: 13px;
+    -fx-text-fill: #f2e6d4;
+}
+
+.profile-message {
+    -fx-font-size: 13px;
+}
+
+.profile-actions-row {
+    -fx-alignment: top-center;
+}
+
+.profile-summary-card {
+    -fx-padding: 12;
+}
+
+.profile-summary-card .profile-section-title {
+    -fx-font-size: 17px;
+}
+
+.profile-summary-card .profile-info-row {
+    -fx-padding: 2 0;
+}
+
+.profile-summary-card .profile-info-label {
+    -fx-font-size: 12px;
+}
+
+.profile-summary-card .profile-info-value {
+    -fx-font-size: 12px;
+}
+
+/* --- Referee Dashboard Styles --- */
+
+.referee-root {
+    -fx-background-color: linear-gradient(to bottom, #1a0b2e, #2d1b4e);
+}
+
+.referee-header {
+    -fx-padding: 20;
+    -fx-background-color: rgba(0, 0, 0, 0.3);
+    -fx-border-color: #764ba2;
+    -fx-border-width: 0 0 2 0;
+}
+
+.referee-title {
+    -fx-font-size: 36px;
+    -fx-font-family: "Impact";
+    -fx-text-fill: #ffd700;
+    -fx-effect: dropshadow(gaussian, #ffd700, 10, 0.5, 0, 0);
+}
+
+.stat-card {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-background-radius: 10;
+    -fx-padding: 20;
+    -fx-min-width: 150;
+    -fx-border-color: #764ba2;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, rgba(118, 75, 162, 0.4), 10, 0, 0, 2);
+}
+
+.stat-value {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #00ffff;
+}
+
+.stat-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #d1d1d1;
+}
+
+.magic-button {
+    -fx-background-color: linear-gradient(to right, #667db6, #0082c8, #0082c8, #667db6);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 30;
+    -fx-border-width: 0;
+}
+
+.magic-button:hover {
+    -fx-effect: dropshadow(gaussian, #00ffff, 15, 0.3, 0, 0);
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
